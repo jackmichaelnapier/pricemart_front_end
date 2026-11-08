@@ -1,5 +1,13 @@
 # pricemart-site, session notes
 
+## 2026-11-07: Diagnoses why overview.pricemart.eu doesn't load: Movistar ISP is...
+
+- overview.pricemart.eu blocked by Movistar during LaLiga match (Saturday 21:00 CET); site IPs confirmed in blocked-movistar.txt at lines 266 and 275
+- DNS resolution works correctly (188.114.96.5, 188.114.97.5 Cloudflare addresses) but connections timeout at Telefonica network boundary
+- www.pricemart.eu on GitHub Pages loads normally, confirming site infrastructure is functional
+- Orange, Vodafone, DIGI, and Masmovil under same court order; blocking repeats every match weekend while on shared Cloudflare IPs
+- Recommended workarounds: VPN, move off Cloudflare proxy, or configure Tailscale exit node on Brain Host for permanent access
+
 ## 2026-10-28: Assistant locates an IBAN in Pricemart's Dropbox invoices and...
 
 - IBAN DE23 3006 0010 0000 1006 77 belongs to DZ BANK AG, primary account for HNC Healthy Nutrition Company GmbH in Bergisch Gladbach, Germany
