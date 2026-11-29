@@ -1,5 +1,21 @@
 # pricemart-site, session notes
 
+## 2026-11-26: User searched for vendor information on Donman B.V., and assistant...
+
+- Donman B.V. proforma PI-2026112001 (EUR 659.04, dated 2026-11-20) located in Pricemart Dropbox /Product Suppliers/Donman B.V/; payment scheduled Week 48 in /Finance/Cashflows/20261126 PM Payments Week 48.xlsx row 12
+- Dutch distributor (Hethstia brand: konjac noodles, rice, plant-based ramen); contact Zhuo Chen at z.chen@hethstia.nl; deal originated Oct 22 as clearance lot, final order placed Nov 13 after oat-containing SKUs excluded
+- ClickUp ticket 12493t4r89h (Oct 22 - Nov 13) shows Anton and Holger negotiated terms; proforma uploaded today but commercial invoice not yet located
+- Proforma contains delivery term mismatch: states DAP Netherlands but billed to Flensburg Germany address
+- Commercial invoice likely pending in Holger's inbox (hs@pricemart.eu) or awaiting request from supplier; assistant drafted next steps to resolve payment reconciliation
+
+## 2026-11-23: User created a ClickUp ticket on the MHD sourcing board assigned to...
+
+- Created ClickUp ticket on MHD board (list 901524226302) assigned to Antonella with status 'sourcing', priority 'high'
+- Ticket covers Nanosupps protein taco offer (2,686 displays, BBD 19.01.2027, no price yet) and hazelnut wafer offer (31,000 units, asking €0.50-0.55 per unit, BBD 03.2027)
+- Attached both product datasheets and included sanitized chat thread showing counterparty negotiation (rejected offer at €0.08-0.10 per unit)
+- Ticket requests Antonella decision on purchase interest for tacos, wafers, or both, with instruction to contact gergo.janos@nanosupps.com if proceeding
+- Flagged missing information for Antonella: exact number of taco displays to confirm, precise wafer best-before date, and pickup location
+
 ## 2026-11-07: Diagnoses why overview.pricemart.eu doesn't load: Movistar ISP is...
 
 - overview.pricemart.eu blocked by Movistar during LaLiga match (Saturday 21:00 CET); site IPs confirmed in blocked-movistar.txt at lines 266 and 275
