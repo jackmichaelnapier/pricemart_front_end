@@ -1,5 +1,20 @@
 # pricemart-site, session notes
 
+## 2026-12-04: Traces three Sigma Nuts payments totaling 4,052.46€ to...
+
+- Identified three Sigma Nuts invoices (147, 148, 9/B/12) as payment completions totaling 4,052.46€ with orders from Oct-Nov, all shipments converging to Flensburg in Week 49 delivery
+- Flagged order growth beyond proformas totaling 1,185.71€: crunchy paste increased 112 jars (56% over-order), new shipping charges added to 148 and 9/B/12, requires clarification with Anton
+- Located ANJ Nutrition invoice 22600153 for 3,029.12€, 15 days overdue (due 19 Nov), combining three Oct-Nov orders shipped together on 5 Nov to Flensburg
+- Verified ANJ bank account (ČSOB) matches confirmation from June 2026, confirmed second ANJ invoice 22600193 for 1,499.20€ payment scheduled next week
+- Noted Sigma invoice 147 filename typo saved as '20271127' instead of '20261127' causing sort errors in SIGMA Dropbox folder
+
+## 2026-12-03: Claude investigates an invoice from Danish Contract Production...
+
+- Located invoice 20230633 from Danish Contract Production (2.900 DKK, dated 17 Feb 2026) in Dropbox Finance folder
+- Retrieved and began parsing multiple Excel invoice files (w49.xlsx, w48.xlsx, c0225.xlsx, c0424.xlsx) to verify invoice details
+- Cross-referenced three related ClickUp tasks to understand the work context and service associated with the invoice
+- Session interrupted by user mid-investigation while examining invoice spreadsheets
+
 ## 2026-11-26: User searched for vendor information on Donman B.V., and assistant...
 
 - Donman B.V. proforma PI-2026112001 (EUR 659.04, dated 2026-11-20) located in Pricemart Dropbox /Product Suppliers/Donman B.V/; payment scheduled Week 48 in /Finance/Cashflows/20261126 PM Payments Week 48.xlsx row 12
